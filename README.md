@@ -1,2 +1,2 @@
 # Atividade-cypress
-Exerccio de fixção
+Exercício de fixção
